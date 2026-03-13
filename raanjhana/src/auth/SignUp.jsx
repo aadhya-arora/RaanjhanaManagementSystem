@@ -49,7 +49,7 @@ function SignUp(){
                         <input type="email" placeholder="Email" className='signupinfo'/>
                         <input type="password" placeholder="Password" className='signupinfo'/>
 
-                        <Link to="#">Forgot your password?</Link>
+                        <Link to="#" className='forgot'>Forgot your password?</Link>
 
                         <button className='sign'>Sign In</button>
                     </form>     
@@ -58,12 +58,12 @@ function SignUp(){
                     <div className="overlay">
 
                         <div className="overlay-panel overlay-left">
-                           <p className='intro'>
+                           {/* <p className='intro'>
                            To keep connected with us please login with your personal info
-                           </p>
+                           </p> */}
 
                            <button 
-                              className="ghost"
+                              className="ghost sign"
                               onClick={() => setIsActive(false)}
                            >
                               Sign In
@@ -71,13 +71,14 @@ function SignUp(){
                         </div>
 
                         <div className="overlay-panel overlay-right">
-                            <p className='intro'>
+                            {/* <p className='intro'>
                             Don't have an account?
-                            </p>
+                            </p> */}
 
                             <button 
-                               className="ghost"
+                               className="ghost sign"
                                onClick={() => setIsActive(true)}
+                               
                             >
                                Sign Up
                             </button>
